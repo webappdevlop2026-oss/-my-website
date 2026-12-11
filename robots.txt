@@ -1,4 +1,6 @@
-﻿User-agent: *
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
 Disallow: /demo-room/
 Disallow: /client-demos/
 Allow: /
