@@ -1,110 +1,132 @@
 ﻿<!DOCTYPE html>
-<html lang="bn">
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog & Resources | Digital Agency by Chandan Das</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="premium-design.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/ajax/libs/font-awesome/6.5.2/css/all.css">
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { background-color: var(--bg); color: var(--text); font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif; }
-        .blog-container { max-width: 1200px; margin: 80px auto; padding: 0 20px; }
-        .blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
-        .blog-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 30px; transition: all 0.4s ease; }
-        .blog-card:hover { transform: translateY(-8px); border-color: rgba(124, 92, 255, 0.5); box-shadow: 0 20px 40px rgba(124, 92, 255, 0.1); }
-        .blog-card h3 { font-size: 22px; margin-bottom: 15px; color: #fff; line-height: 1.4; }
-        .blog-card p { color: var(--muted); font-size: 15px; line-height: 1.6; margin-bottom: 25px; }
-        .blog-btn { display: inline-block; background: var(--grad); color: #fff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: 0.3s; }
-        .blog-btn:hover { opacity: 0.9; transform: scale(1.05); }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog &amp; Resources | Digital Agency by Chandan Das</title>
+<meta name="description" content="Expert guides on web design, SEO, ecommerce, and digital marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="premium-design.css">
+<style>
+body{background:var(--bg);color:var(--text);font-family:var(--font)}
+.blog-header{padding:60px 0 20px;text-align:center}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;padding:20px 0 80px}
+.blog-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:all .3sease}
+.blog-card:hover{border-color:rgba(124,92,255,.45);transform:translateY(-5px);box-shadow:0 10px 30px rgba(0,0,0,.2);background:var(--surface2)}
+.blog-card h3{font-size:20px;margin-bottom:10px;color:#fff;line-height:1.4}
+.blog-card p{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:20px}
+.blog-btn{display:inline-flex;align-items:center;gap:8px;color:var(--accent2);font-weight:600;font-size:14px}
+.blog-btn:hover{color:#fff}
+</style>
 </head>
 <body>
 
-    <header class="hdr">
-        <div class="wrap">
-            <a class="brand" href="/">
-                <span class="logo">CD</span>
-                <span><b>Digital Agency by Chandan Das</b><small>Web, App &amp; Software Expert &bull; Freelancer</small></span>
-            </a>
-            <nav class="nav">
-                <a href="/">Home</a>
-                <a href="blog-articles.html">Blog</a>
-                <a href="/#contact">Contact</a>
-            </nav>
-        </div>
-    </header>
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="logo">CD</span>
+      <span><b>Digital Agency by Chandan Das</b><small>Web, App &amp; Software Expert &bull; Freelancer</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html##services">Services</a>
+      <a href="index.html##work">Industries</a>
+      <a href="index.html##process">Process</a>
+      <a href="index.html##about">About</a>
+      <a href="blog-articles.html">Blog</a>
+      <a href="index.html##contact">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="call-link" href="tel:+917549459770"><i class="fa-solid fa-phone"></i>7549459770</a>
+      <a class="btn btn-wa btn-sm" href="https://wa.me/917549459770?text=Hello%20Chandan%20Das%2C%20I%20want%20to%20discuss%20a%20project" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+    </div>
+  </div>
+</header>
 
-    <section class="blog-container">
-        <h2 style="font-size: 36px; margin-bottom: 40px; text-align: center;">যামালের কদ্ই ওগাইদ</h2>
-        
-        <div class="blog-grid">
-            <div class="blog-card">
-                <h3>রেকর কারনঞর কিংবা</h3>
-                <p>আকার দোকান ঈওগালা আন্রে চোকানকারনর প্রযজালা আন্রে চোকানারনর প্রভা দেখেন ঞাতার প্রবাস আন্রে চোকানা প্রবাসজন আরঃ কারাদ প্রবাস আন্রে চোকানা প্রবাসজন আরঃ কারাদ প্রবাস আন্রে চোকানা প্রবাসজন আরঃ কারাদ প্রবাস আন্রে চোকানা প্রবাসজন</p>
-                <a href="blog-small-shop-website-cost.html" class="blog-btn">যামালের উপ্চেকার <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
+<main class="wrap">
+  <section class="blog-header rv">
+    <span class="eyebrow">Resources</span>
+    <h1 class="h2">Galides to grow online</h1>
+    <p class="lead">Business barhano ar growing online jebi sahaj guide ar tips.</p>
+  </section>
 
-            <div class="blog-card">
-                <h3>ভুরাজপুরেজেগধন বেবসাইটৄ ডষাএস প্রবাস</h3>
-                <p>আকরে দোকান ঈওগালা আন্রে চোকানারর প্রবাস আন্রে চোকানারর প্রবাস আন্রে চোকানারর প্রবাস আন্রে চোকানারর প্রবাস আন্রে চোকানারর প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
-                <a href="blog-website-design-dubrajpur.html" class="blog-btn">য৽ামালের উপ্ছুক্রারেগেওজ আরং কারাদ প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
-                <a href="blog-website-design-dubrajpur.html" class="blog-btn">যামালের উপ্ছুক্রারেগেওজ আরং কারাদ প্রবাস আন্রে চোকানা প্রবাস</a>
-            </div>
-            
-            <div class="blog-card">
-                <h3>ব্যবসার জাঁট উফ、রেটেক্স কিংবা</h3>
-                <p>আকরে দোকান ঈওগালা আন্রে চোকানারর প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
-                <a href="blog-grow-business-online.html" class="blog-btn">যামালের উপ্চেকার <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-            
-            <div class="blog-card">
-                <h3>Facebook Page বনান Website</h3>
-                <p>চেকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
-                <a href="blog-facebook-page-vs-website.html" class="blog-btn">যামালের উপ্ছুক্রারেগেওজ আরং কারাদ প্রবাস আন্রে চোকানা প্রবাস</a>
-            </div>
+  <section class="blog-grid">
+    <!-- Blog 1 -->
+    <div class="blog-card rv">
+      <h3>ছেযেরসাযজ কয্িংদর চেকানা প্রবাস</h3>
+      <p>আপানা দাকানের চেকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-small-shop-website-cost.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-            <div class="blog-card">
-                <h3>E-commerce Website কিং কেন দাকার></h3>
-                <p>চেকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
-                <a href="blog-ecommerce-website-benefits.html" class="blog-btn">যামালের উপ্চেকার <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
+    <!-- Blog 2 -->
+    <div class="blog-card rv">
+      <h3>চ্ল্যুনার ওয়েজাইকনগাকের আরং কারাদ প্রবাস</h3>
+      <p>আপানা আবার ঙেক্ষেনর প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-website-design-dubrajpur.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-            <div class="blog-card">
-                <h3>SEO খিং চেকানা প্রবাস আন্রে চোকানা প্রবাস</h3>
-                <p>চেগানা পেক্দেক্ষেক্ষ কিংবা</p>
-                <a href="blog-local-seo-google-business-west-bengal.html" class="blog-btn">যামালের ঩িগিগ৏টে কারাদ প্রবাস</a>
-            </div>
+    <!-- Blog 3 -->
+    <div class="blog-card rv">
+      <h3>ব্যবসার জারুরুরি চেকানা প্রবাস</h3>
+      <p>আপানা ব্যবসা চেকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-grow-business-online.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-            <div class="blog-card">
-                <h3>Digital Marketing দ্যাকেস কিং চেকানা প্রবাস আন্রে চোকানা প্রবাস</h3>
-                <p>চেগানা পেক্দেক্ষেক্ষ কিংবা</p>
-                <a href="blog-digital-marketing-service.html" class="blog-btn">যামালের ঩িগিগ৏টে কারাদ প্রবাস</a>
-            </div>
+    <!-- Blog 4 -->
+    <div class="blog-card rv">
+      <h3>Facebook Page vs Website</h3>
+      <p>চেকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-facebook-page-vs-website.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-            <div class="blog-card">
-                <h3>Mobile App Development Service</h3>
-                <p>চেগানা পেক্দেক্ষেক্ষ কিংবা</p>
-                <a href="blog-mobile-app-development.html" class="blog-btn">যামালের ঩িগিগ৏টে কারাদ প্রবাস</a>
-            </div>
+    <!-- Blog 5 -->
+    <div class="blog-card rv">
+      <h3>E-commerce Website কিং কেন দাকার></h3>
+      <p>নেটা কাবার প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-ecommerce-website-benefits.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-            <div class="blog-card">
-                <h3>Digital Visiting Card-Љr সুশ্ঠামে</h3>
-                <p>কাগিকিং রাধানা উপ্চেকার প্রবাস আন্রে চোকানা প্রবাস</p>
-                <a href="blog-digital-visiting-card.html" class="blog-btn">যামালের উপ্ছুক্রারেগেওজ আরং কারাদ প্রবাস আন্রে চোকানা প্রবাস</a>
-            </div>
-        </div>
-    </section>
+    <!-- Blog 6 -->
+    <div class="blog-card rv">
+      <h3>SEO কিংবা</h3>
+      <p>গুগল যানা চেকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-local-seo-google-business-west-bengal.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
 
-    <footer class="site-footer" style="margin-top: 80px;">
-        <div class="wrap">
-            <div class="f-bottom">
-                <span>&copy; 2026 Digital Agency by Chandan Das. All rights reserved.</span>
-                <span>www.digitalagencybychandandas.in</span>
-            </div>
-        </div>
-    </footer>
+    <!-- Blog 7 -->
+    <div class="blog-card rv">
+      <h3>Digital Marketing</h3>
+      <p>আপানা আবার চেকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-digital-marketing-service.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <!-- Blog 8 -->
+    <div class="blog-card rv">
+      <h3>Mobile App Development</h3>
+      <p>চেকানা প্রবাস আন্রে চোকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-mobile-app-development.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <!-- Blog 9 -->
+    <div class="blog-card rv">
+      <h3>Digital Visiting Card</h3>
+      <p>চেগানা চেকানা প্রবাস আন্রে চোকানা প্রবাস</p>
+      <a href="blog-digital-visiting-card.html" class="blog-btn">Read Guide <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="f-bottom">
+      <span>&copy; 2026 Digital Agency by Chandan Das. All rights reserved.</span>
+      <span>www.digitalagencybychandandas.in</span>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
