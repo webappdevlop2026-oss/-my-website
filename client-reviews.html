@@ -24,24 +24,24 @@
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MRSNF9KC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <div class="top">Approved Client Reviews â€¢ Independent Freelancer â€¢ West Bengal</div>
+  <div class="top">Approved Client Reviews • Independent Freelancer • West Bengal</div>
   <div class="nav"><div class="navin"><a class="brand" href="/"><div class="logo">CD</div><div><strong>Digital Agency by Chandan Das</strong><small>Independent Freelance Web & App Developer</small></div></a><div class="navlinks"><a class="btnlink" href="/">Home</a><a class="btnlink primary" href="/client-feedback.html">Give Feedback</a></div></div></div>
 
   <section class="hero">
-    <div><span class="tag">â˜… APPROVED CLIENT TESTIMONIALS</span><h1>What Clients <span>Say</span></h1><p>Only feedback that a real client has submitted and permitted for public display is shown here. Reviews are published after manual approval.</p></div>
-    <div class="heroCard"><h3>Transparent review policy</h3><p>I do not auto-publish every form submission. Client identity, project details and public permission are checked before a review is added to this page.</p><div class="stats"><div class="stat"><b id="reviewCount">0</b><small>Approved Reviews</small></div><div class="stat"><b id="avgRating">â€”</b><small>Average Rating</small></div></div></div>
+    <div><span class="tag">★ APPROVED CLIENT TESTIMONIALS</span><h1>What Clients <span>Say</span></h1><p>Only feedback that a real client has submitted and permitted for public display is shown here. Reviews are published after manual approval.</p></div>
+    <div class="heroCard"><h3>Transparent review policy</h3><p>I do not auto-publish every form submission. Client identity, project details and public permission are checked before a review is added to this page.</p><div class="stats"><div class="stat"><b id="reviewCount">0</b><small>Approved Reviews</small></div><div class="stat"><b id="avgRating">—</b><small>Average Rating</small></div></div></div>
   </section>
 
   <main class="wrap">
     <div class="toolbar"><div><h2>Approved Client Reviews</h2><p>Published only after client permission and manual approval.</p></div><a class="btnlink" href="/client-feedback.html">Submit Client Feedback</a></div>
     <section id="reviewsGrid" class="grid"></section>
-    <section id="emptyState" class="empty"><div class="icon">ðŸ’¬</div><h3>No approved reviews published yet</h3><p>Once a client submits genuine feedback and allows it to be shown publicly, the approved review will appear here.</p><a class="btnlink primary" href="/client-feedback.html">Open Feedback Page</a></section>
+    <section id="emptyState" class="empty"><div class="icon">💬</div><h3>No approved reviews published yet</h3><p>Once a client submits genuine feedback and allows it to be shown publicly, the approved review will appear here.</p><a class="btnlink primary" href="/client-feedback.html">Open Feedback Page</a></section>
     <div class="note">Note: Ratings shown on this page are website testimonials only. They are not Google Business Profile ratings.</div>
-    <div class="cta"><div><h3>Worked with me on a project?</h3><p>You can share your experience through the private client feedback page. Public display is always your choice.</p></div><a href="/client-feedback.html">Leave Feedback â†’</a></div>
-    <div class="cta"><div><h3>Google-ব রিব­িব‰ ব¦িব¨</h3><p>ব†ব®াব¦ের ব•াবœ ব­াব²ো ব²াব—ব²ে Google Business Profile-ব ব†বªব¨ার ব¸্Ž ব®ব¤াব®ব¤ ব²িব–্ব¨৳¤</p></div><a href="https://g.page/r/CWw0lB_VM0oYEBM/review" target="_blank" rel="noopener">Google Review â†’</a></div>
+    <div class="cta"><div><h3>Worked with me on a project?</h3><p>You can share your experience through the private client feedback page. Public display is always your choice.</p></div><a href="/client-feedback.html">Leave Feedback →</a></div>
+    <div class="cta"><div><h3>Google-এ রিভিউ দিন</h3><p>আমাদের কাজ ভালো লাগলে Google Business Profile-এ আপনার সৎ মতামত লিখুন।</p></div><a href="https://g.page/r/CWw0lB_VM0oYEBM/review" target="_blank" rel="noopener">Google Review →</a></div>
   </main>
 
-  <footer><b>Digital Agency by Chandan Das</b><br>Independent Freelance Web & App Developer â€¢ Dubrajpur, Birbhum, West Bengal<br>Call: 7549459770 â€¢ WhatsApp: 7549459770 â€¢ www.digitalagencybychandandas.in</footer>
+  <footer><b>Digital Agency by Chandan Das</b><br>Independent Freelance Web & App Developer • Dubrajpur, Birbhum, West Bengal<br>Call: 7549459770 • WhatsApp: 7549459770 • www.digitalagencybychandandas.in</footer>
 
   <script>
     function esc(s){return String(s??'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]))}
@@ -52,8 +52,8 @@
       if(!reviews.length){grid.style.display='none';empty.style.display='block';return}
       const avg=reviews.reduce((a,r)=>a+Number(r.rating||0),0)/reviews.length;document.getElementById('avgRating').textContent=avg.toFixed(1)+'/5';
       grid.innerHTML=reviews.map(r=>{
-        const rating=Math.max(1,Math.min(5,Number(r.rating||5))); const stars='â˜…'.repeat(rating)+'â˜†'.repeat(5-rating);
-        return `<article class="card"><div class="reviewhead"><div class="who"><div class="avatar">${esc(initials(r.name||'Client'))}</div><div><strong>${esc(r.name||'Client')}</strong><small>${esc(r.project||r.business||'Client Project')}</small></div></div><div class="stars" aria-label="${rating} out of 5">${stars}</div></div><p class="text">â€œ${esc(r.review||'')}â€</p><div class="meta"><span class="pill verified">âœ“ Approved Client</span>${r.service?`<span class="pill">${esc(r.service)}</span>`:''}${r.location?`<span class="pill">${esc(r.location)}</span>`:''}</div></article>`
+        const rating=Math.max(1,Math.min(5,Number(r.rating||5))); const stars='★'.repeat(rating)+'☆'.repeat(5-rating);
+        return `<article class="card"><div class="reviewhead"><div class="who"><div class="avatar">${esc(initials(r.name||'Client'))}</div><div><strong>${esc(r.name||'Client')}</strong><small>${esc(r.project||r.business||'Client Project')}</small></div></div><div class="stars" aria-label="${rating} out of 5">${stars}</div></div><p class="text">“${esc(r.review||'')}”</p><div class="meta"><span class="pill verified">✓ Approved Client</span>${r.service?`<span class="pill">${esc(r.service)}</span>`:''}${r.location?`<span class="pill">${esc(r.location)}</span>`:''}</div></article>`
       }).join('');
     }).catch(()=>{document.getElementById('reviewsGrid').style.display='none';document.getElementById('emptyState').style.display='block'});
   </script>
