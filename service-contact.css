@@ -1,0 +1,21 @@
+/* Scoped example links and project shortcuts on service pages. */
+.cd-actions,.cd-actions *,.cd-dock,.cd-dock *{box-sizing:border-box}
+.cd-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:18px 0 0;margin-top:22px;border-top:1px solid #ffffff29}
+.cd-actions a,.cd-dock a{font-family:system-ui,sans-serif;font-weight:650;text-decoration:none;font-size:15px;line-height:1.45}
+.cd-actions a{display:inline-flex;align-items:center;min-height:44px;color:#b9d7ff;text-decoration:underline;text-underline-offset:5px}
+.cd-actions a:first-child{background:#e5e6ff;color:#171941;padding:10px 16px;border-radius:10px;text-decoration:none}
+.cd-actions a:hover,.cd-dock a:hover{filter:brightness(1.12)}
+.cd-dock{display:none}
+.cd-actions a:focus-visible,.cd-dock a:focus-visible{outline:3px solid #45deff;outline-offset:3px}
+@media(max-width:720px){
+  body.cd-service{padding-bottom:calc(88px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+  .cd-service h1{font-size:clamp(29px,7.6vw,42px);line-height:1.18;letter-spacing:-.025em}
+  .cd-service :is(.nav,header,nav){flex-wrap:wrap;gap:12px}
+  .cd-service .brand{white-space:normal}
+  .cd-service .btn{font-size:15px}
+  .cd-dock{position:fixed;z-index:45;left:0;right:0;bottom:0;display:grid;gap:8px;grid-template-columns:1fr 2.2fr;padding:10px 14px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #ffffff21;background:#080d1efc}
+  .cd-dock a{display:grid;place-items:center;min-height:46px;color:#f5f6ff;border-radius:11px;border:1px solid #ffffff36}
+  .cd-dock a:last-child{color:#062c26;background:#6dedba;border:none}
+  .cd-actions{gap:5px 16px}
+}
+@media(max-width:720px){.cd-service .float{display:none!important}}

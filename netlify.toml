@@ -1,5 +1,5 @@
 [[redirects]]
-  from = "/*"
+  from = "https://digitalagencybychandandas.in/*"
   to = "https://www.digitalagencybychandandas.in/:splat"
   status = 301
   force = true

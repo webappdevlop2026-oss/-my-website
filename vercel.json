@@ -87,6 +87,11 @@
                           "permanent":  true
                       },
                       {
+                          "source":  "/paid-ads-lead-generation-west-bengal.html",
+                          "destination":  "/digital-services-west-bengal.html",
+                          "permanent":  true
+                      },
+                      {
                           "source":  "/blog.html",
                           "destination":  "/blog-articles.html",
                           "permanent":  true

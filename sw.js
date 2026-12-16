@@ -1,5 +1,5 @@
-/* v34.0.0 build: 2026-09-13-no-pricing */
-const CACHE_NAME='digital-agency-chandan-v3901-analytics';
+/* Public site 2026-12-16 */
+const CACHE_NAME='digital-agency-chandan-v4010-portfolio';
 const CORE=['/manifest.json'];
 
 function stripHomePricing(html){
@@ -55,7 +55,7 @@ self.addEventListener('install',event=>{
 self.addEventListener('activate',event=>{
   event.waitUntil((async()=>{
     const names=await caches.keys();
-    await Promise.all(names.filter(name=>name!==CACHE_NAME).map(name=>caches.delete(name)));
+    await Promise.all(names.filter(name=>name.startsWith('digital-agency-chandan-') && name!==CACHE_NAME).map(name=>caches.delete(name)));
     await self.clients.claim();
   })());
 });
@@ -66,6 +66,7 @@ self.addEventListener('fetch',event=>{
 
   const url=new URL(request.url);
   const path=url.pathname;
+  if (url.origin!==self.location.origin) return;
   if(url.origin===self.location.origin && (['/central-admin','/central-admin.html','/agency-admin-2026','/agency-admin-2026.html','/agency-control-2026','/agency-control-2026.html','/secure-admin-portal'].includes(path) || path.startsWith('/secure-admin-portal/'))){
     event.respondWith(Promise.resolve(Response.redirect(new URL('/',url).href,302)));
     return;

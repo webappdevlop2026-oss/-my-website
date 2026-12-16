@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 640" fill="none">
+  <title>Evening light over a pine forest in the hills</title>
+  <defs>
+    <linearGradient id="sky" x2=".15" y2="1"><stop stop-color="#364c98"/><stop offset=".26" stop-color="#8d84ce"/><stop offset=".48" stop-color="#fa9d8e"/><stop offset=".6" stop-color="#ffd278"/><stop offset="1" stop-color="#cf456b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffdc84"/><stop offset="1" stop-color="#ff945d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffde8"/><stop offset="1" stop-color="#ffd586"/></linearGradient>
+    <linearGradient id="hills" x2="0" y2="1"><stop stop-color="#684889"/><stop offset="1" stop-color="#ce7185"/></linearGradient>
+    <linearGradient id="near" x2=".15" y2="1"><stop stop-color="#2b285a"/><stop offset="1" stop-color="#674679"/></linearGradient>
+    <path id="pine" d="M0 0l-3 17-5 10 4-1-8 13 5-2-9 15 7-1-12 18 10-3-14 20 12-3-14 16 25-4v14h6V95l24 5-13-18 11 5-12-21 8 4-11-20 6 3-10-18 6 5-8-15 4 3-6-13Z"/>
+    <g id="grove"><use xlink:href="#pine" transform="translate(0 28) scale(.7)"/><use xlink:href="#pine" transform="translate(23 5) scale(.92)"/><use xlink:href="#pine" transform="translate(44 35) scale(.68)"/><use xlink:href="#pine" transform="translate(62 14) scale(.85)"/><use xlink:href="#pine" transform="translate(81 44) scale(.55)"/><use xlink:href="#pine" transform="translate(100 0)"/></g>
+    <pattern id="dots" width="143" height="119" patternUnits="userSpaceOnUse"><circle cx="26" cy="40" r="1.4" fill="white"/><circle cx="94" cy="82" r=".9" fill="#ffefdd"/><circle cx="74" cy="21" r=".75" fill="#fff"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1000v640H0z"/><path fill="url(#dots)" opacity=".57" d="M0 0h1000v195H0z"/>
+  <circle cx="724" cy="264" r="280" fill="url(#glow)"/><circle cx="724" cy="264" r="79" fill="url(#sun)"/>
+  <g fill="#ffe1c1" opacity=".6"><path d="m446 208 112-14 42 8 100 5zM625 288l167-10 18-5 118 12zM845 165l155-33v22zM344 252l121-8 20 4 72 6z"/></g>
+  <g stroke="#4c335a" stroke-width="3" stroke-linecap="round"><path d="M577 158q12 0 19 8 7-15 22-16m-69 32q7 0 11 5 3-8 11-10m51-42q7-1 11 4 4-7 11-8"/></g>
+  <path fill="#da7e85" d="M0 386l145-93 137 50 63-17 79 22 89-57 26 3 59-44 87 73 24-8 59 23 101-51 131-2v190H0Z"/>
+  <path fill="#ffbe91" d="m596 249 30 28-15-2 15 20-28-18-6 8-16-8-17 5z"/>
+  <path fill="url(#hills)" d="M0 266l210 115 143-78 43 9 56 38 43-12 90 44 48-14 101-47 52 18 81-85 21-6 44-39 68 34v277H0Z"/>
+  <path fill="#af6689" d="m868 254-44 55 44-32 26-5 22-33 17-31-47 41-12 1z"/>
+  <path fill="url(#near)" d="m0 350 119 6 132 45 89-9 89 40 108 20 98-46 50-6 62-22 76-17 73-45 104-28v257H0Z"/>
+  <path fill="#242449" d="M0 327q118 20 258 95t205 60q145-4 259-57t278-86v301H0Z"/>
+  <g fill="#242449"><use xlink:href="#grove" transform="translate(658 392) scale(.45)"/><use xlink:href="#grove" transform="translate(710 378) scale(.5)"/><use xlink:href="#grove" transform="translate(770 344) scale(.6)"/><use xlink:href="#grove" transform="translate(822 309) scale(.75)"/><use xlink:href="#grove" transform="translate(910 259) scale(1)"/></g>
+  <path fill="#11182e" d="M0 394q135 14 294 87 96 40 218 40l116 3 104-20 120-49 148-49v234H0Z"/>
+  <g fill="#11182e"><use xlink:href="#grove" transform="translate(55 223) scale(2.25)"/><use xlink:href="#grove" transform="translate(287 386) scale(1.2)"/><use xlink:href="#grove" transform="translate(420 446) scale(.75)"/><use xlink:href="#grove" transform="translate(500 457) scale(.72)"/><use xlink:href="#grove" transform="translate(824 348) scale(1.25)"/><use xlink:href="#pine" transform="translate(954 155) scale(2.8)"/><use xlink:href="#pine" transform="translate(989 208) scale(2.3)"/></g>
+  <g transform="translate(608 376)">
+    <path d="M0 155 67 8l72 133z" fill="#17172c"/><path d="m67 8 97 9 64 89-89 35Z" fill="#55334b"/>
+    <path d="m155 68 12-7 2-40-14-3Z" fill="#241c37"/><path d="m70 7 96 9 61 88M1 152 67 8l72 134" stroke="#ffad70" stroke-width="4"/>
+    <path d="M29 137 67 48l41 82Z" fill="#ffb25b"/><path d="m47 135 20-56 25 53Z" fill="#ffdd8f"/><path stroke="#48223b" stroke-width="5" d="M67 46v100M42 103l54-4M50 103v36m34-39v32"/>
+    <path fill="#11182e" d="m139 142 90-38-2 42-89 14Z"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(ellipse farthest-side at 85% 10%,#231e52 0%,transparent 55%),#070b18;color:#f6f7ff;font:16px/1.65 system-ui,sans-serif}
+a{color:#bcdbff;text-decoration:none}a:hover{text-decoration:underline}
+.tv-wrap{max-width:1200px;margin:auto;padding:0 24px}
+.tv-top,.tv-links,.tv-controls{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.tv-top{justify-content:space-between;padding:22px 0;border-bottom:1px solid #ffffff25}
+.tv-top a:first-child{font-weight:750;color:white}
+.tv-logo-name{display:inline-block;background:#7658df;color:white;border-radius:11px;padding:6px 10px;margin-right:9px;font-size:15px}
+.tv-links{font-size:14px}
+.tv-intro{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:60px 0}
+.tv-controls{gap:12px;margin-top:26px}
+.tv-controls a{min-height:46px;background:#74ecc2;color:#0b2222;border-radius:12px;padding:12px 17px;font-weight:700}
+.tv-controls a+a{background:#1e2443;color:white;border:1px solid #ffffff30}
+.tv-kicker{font-weight:700;letter-spacing:.12em;color:#90d7fa;font-size:13px;text-transform:uppercase}
+h1{font-size:clamp(40px,4.2vw,61px);line-height:1.06;letter-spacing:-.045em;margin:20px 0}
+h1 span{color:#acb0ff}
+p{color:#bbc5de}
+h2{font-size:clamp(24px,3vw,36px);line-height:1.25;letter-spacing:-.03em}
+.tv-cards{margin:26px 0 36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+article{padding:24px;border:1px solid #ffffff21;background:#101830;border-radius:18px}
+article h3{margin-bottom:9px}
+article a{display:inline-block;margin-top:10px}
+.tv-summary{padding:32px 0 40px;border-top:1px solid #ffffff26}
+.tv-summary p{max-width:740px;margin-top:16px}
+footer{padding:24px 0;border-top:1px solid #ffffff20}
+.tv-tip{padding:12px 0;font-size:14px}
+@media(max-width:900px){.tv-wrap{max-width:660px;padding:0 16px}.tv-intro,.tv-cards{grid-template-columns:1fr;gap:22px}.tv-intro{padding:32px 0}.tv-top{gap:10px}.tv-links{gap:16px}.tv-top>a{font-size:14px}.tv-controls a{font-size:14px;padding:10px 12px}.tv-intro h1{font-size:clamp(34px,8vw,46px)}}

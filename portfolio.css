@@ -1,0 +1,69 @@
+/* Standalone examples use local artwork and system fonts. */
+.studio{position:relative;min-width:0;width:100%;max-width:590px;isolation:isolate;scroll-margin-top:12px;color:#eff4ff;font-family:inherit;line-height:1.4}
+.studio:before{content:"";position:absolute;inset:7% -4%;border-radius:50%;background:#644aff33;filter:blur(48px);z-index:-1;pointer-events:none}
+.studio button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;transition:background .15s}
+.studio button:focus-visible,.studio a:focus-visible{outline:3px solid #23d6f5;outline-offset:2px}
+.studio [hidden]{display:none!important}
+.switcher{display:flex;gap:3px;padding:4px;background:#11172e;border:1px solid #ffffff24;border-radius:16px;margin:0 0 13px}
+.switcher button{min-width:0;flex:auto;min-height:42px;color:#b8c2da;font-size:14px;font-weight:650;border-radius:11px}
+.switcher button:hover{background:#22294b}
+.switcher button[aria-pressed=true]{background:#e0e6ff;color:#17113d;box-shadow:0 3px 10px #0002}
+.canvas{position:relative;box-shadow:0 20px 54px #0004;border:1px solid #ffffff36;border-radius:22px;overflow:hidden;background:#121933}
+.screen{display:flex;flex-direction:column;justify-content:space-between;min-height:333px;aspect-ratio:1.45;padding:26px;position:relative;isolation:isolate}
+.scenery,.channel{background:#273560;color:white}
+.scenery:before,.channel:before{content:"";z-index:-2;position:absolute;inset:0;background:center / cover no-repeat url("ridge.svg")}
+.scenery:after,.channel:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1a153fba,transparent 73%),linear-gradient(0deg,#10162cd9,transparent 29%)}
+.mini-brand,.visit-brand{display:flex;align-items:center;font-weight:800;font-size:18px;gap:8px}
+.mini-brand span,.visit-brand span{margin-left:auto;font-size:12px;font-weight:600;letter-spacing:.02em}
+.scenic-text{font:normal clamp(40px,4.4vw,62px)/.99 Georgia,serif;letter-spacing:-.045em;text-shadow:0 3px 14px #251b5a55;padding-bottom:15px}
+.stay-pick,.remote,.inventory{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.stay-pick small,.visit small,.stock small,.stock .inventory span{display:block;font-size:12px;line-height:1.6}
+.stay-pick small{color:#ded9ef}
+.stay-pick strong{font-size:14px}
+.stay-pick button{font-weight:700;background:#ffedcf;color:#311f27;font-size:14px;border-radius:10px;padding:13px 16px}
+.stay-pick button:hover{background:#fff}
+.visit,.stock{background:#f1f3ff;color:#1b2153;gap:12px}
+.visit-brand b,.patient>span{display:grid;place-items:center;width:30px;height:30px;background:#285bc9;color:#fff;border-radius:8px;font-size:22px}
+.patient{display:flex;align-items:center;gap:15px;padding:13px;border-radius:12px;background:white}
+.patient>span{width:46px;height:46px;border-radius:50%;font-size:15px;background:#c4e9dd;color:#075948}
+.times{display:flex;gap:6px}
+.times button,.inventory button,.remote button{background:white;border:1px solid #ccd2ed;color:#222151;border-radius:10px;min-height:44px;padding:0 6px;font-size:14px;font-weight:700}
+.times button{flex:1}
+.times button[aria-pressed="true"]{background:#2446b0;color:white}
+.visit .demo-state{margin:0;padding:14px 8px;background:#d3f1e8;color:#0b534d;font-weight:bold;text-align:center;border-radius:12px;font-size:14px}
+.channel:before{transition:filter .2s}
+.channel[data-frame="1"]:before{filter:hue-rotate(70deg) brightness(1.15);transform:scaleX(-1)}
+.channel[data-frame="2"]:before{filter:hue-rotate(-50deg) brightness(.58);transform:scale(1.2)}
+.tv-logo{color:#ffbc85}
+.tv-info{margin-top:auto;margin-bottom:20px}
+.tv-info strong{display:block;font-size:clamp(32px,4vw,54px);letter-spacing:-.045em}
+.tv-info small{font-size:13px;letter-spacing:.09em;text-transform:uppercase}
+.remote{font-size:13px;font-weight:600;padding-top:12px;border-top:1px solid #fff5}
+.remote button,.inventory button{min-width:46px;font-size:20px}
+.remote button:hover,.inventory button:hover{background:#c4edfa}
+.stock{gap:6px;background:#f9f8ff}
+.stock>strong{font-size:34px}
+.stock small{margin-top:8px}
+.spark{display:flex;align-items:end;gap:3%;height:95px;background:repeating-linear-gradient(to top,#dce2ed 0 1px,transparent 1px 25%)}
+.spark i{flex:1;background:#aaa3ed;border-radius:6px 6px 0 0}
+.spark i:last-of-type{background:#4f42c2}
+.inventory{padding:8px 0 0}
+.inventory div{margin-right:auto}
+.demo-caption{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:12px;font-size:13px;color:#bdc5e0}
+.demo-caption span:before{content:"";display:inline-block;background:#79e8ce;width:6px;height:6px;border-radius:50%;margin:0 7px 2px 0}
+.demo-caption a{font-weight:700;color:#a9d8ff;padding:6px 0}
+.demo-caption a:hover{text-decoration:underline}
+@media(max-width:900px){.studio{margin-inline:auto}.scenic-text{font-size:clamp(44px,9vw,66px)}}
+@media(max-width:520px){
+ .studio .screen{min-height:290px;aspect-ratio:auto;padding:18px}
+ .scenery:before{background-position:62% center}
+ .scenic-text{font-size:42px}
+ .switcher button,.stay-pick strong,.stay-pick button,.times button,.visit .demo-state{font-size:12px}
+ .stay-pick button{padding:12px}
+ .mini-brand,.visit-brand{font-size:16px}
+ .mini-brand span,.visit-brand span,.demo-caption{font-size:11px}
+ .studio .visit,.studio .stock{gap:9px}
+ .patient{padding:8px;gap:8px}
+ .spark{height:68px}
+}
+@media(max-width:360px){.mini-brand span{display:none}.stay-pick button{padding:12px 6px}.screen{font-size:14px}.demo-caption span:before{display:none}.studio .screen{padding:14px}.switcher button{font-size:11px}}

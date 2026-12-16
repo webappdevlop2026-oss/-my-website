@@ -5,7 +5,7 @@
 const SUPABASE_URL = 'https://vkkqfodjnvmozcupmdie.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_7PezfOHheRM_lhhTPqfp1w_3RscyPqk';
 
-const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+const sb = window.supabase?.createClient ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 window.sb = sb;
 
 // Fetch site-wide settings.

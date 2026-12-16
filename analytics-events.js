@@ -4,7 +4,7 @@
   if (window.agencyTrack) return;
   var measurementId = 'G-9929BK5LN5';
   window.agencyTrack = function (name, details) {
-    if (!['whatsapp_click', 'call_click', 'generate_lead'].includes(name)) return;
+    if (!['whatsapp_click', 'call_click', 'generate_lead', 'demo_select', 'quote_start'].includes(name)) return;
     if (typeof window.gtag !== 'function') return;
     var params = {send_to: measurementId, transport_type: 'beacon', page_location: location.origin + location.pathname};
     ['contact_method', 'lead_source'].forEach(function (key) {
@@ -17,6 +17,9 @@
     var anchor = event.target.closest && event.target.closest('a[href]');
     if (!anchor) return;
     var href = anchor.getAttribute('href') || '';
+    if (anchor.hasAttribute('data-quote-link') || anchor.hasAttribute('data-sample-quote')) {
+      window.agencyTrack('quote_start',{lead_source:anchor.hasAttribute('data-sample-quote')?'portfolio':'service_page'});
+    }
     var method;
     if (/^tel:/i.test(href)) method = 'call';
     else {
@@ -25,6 +28,6 @@
         if (url.protocol === 'https:' && ['wa.me', 'api.whatsapp.com', 'web.whatsapp.com'].includes(url.hostname)) method = 'whatsapp';
       } catch (_) { return; }
     }
-    if (method) window.agencyTrack(method + '_click', {contact_method: method, lead_source: 'website_link'});
+    if (method) window.agencyTrack(method + '_click', {contact_method: method, lead_source: anchor.dataset.contactSource || (anchor.closest('.mbar') ? 'mobile_bar' : anchor.closest('.hdr') ? 'header' : anchor.closest('#contact') ? 'contact_section' : 'website_link')});
   }, true);
 })();
