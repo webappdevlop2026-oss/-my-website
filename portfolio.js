@@ -1,9 +1,6 @@
 /* Public samples only. No client records or external calls. */
 (() => {
   const block = document.querySelector('[data-studio]');
-  if (!block) return;
-  const local = s => block.querySelector(s);
-  const all = s => [...block.querySelectorAll(s)];
   const labels = {
     seo: ['SEO / Google Business','Get an SEO quote'],
     web: ['Website Design','Get a website quote'],
@@ -11,8 +8,13 @@
     tv: ['Smart TV / OTT App','Get a TV app quote'],
     soft: ['Admin Panel / Software','Get a software quote']
   };
-  const quote = local('[data-sample-quote]');
   const service = document.getElementById('serviceSelect');
+  const params = new URLSearchParams(location.search);
+  if (service && Object.hasOwn(labels,params.get('quote'))) service.value = labels[params.get('quote')][0];
+  if (!block) return;
+  const local = s => block.querySelector(s);
+  const all = s => [...block.querySelectorAll(s)];
+  const quote = local('[data-sample-quote]');
   function choose(key, clicked) {
     if (!['web','app','tv','soft'].includes(key)) key = block.dataset.start;
     all('[data-choice]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.choice === key)));
@@ -29,9 +31,7 @@
     if (clicked) window.agencyTrack?.('demo_select',{lead_source:key});
   }
   all('[data-choice]').forEach(button => button.addEventListener('click', () => choose(button.dataset.choice,true)));
-  const params = new URLSearchParams(location.search);
   choose(params.get('demo') || block.dataset.start,false);
-  if (service && Object.hasOwn(labels,params.get('quote'))) service.value = labels[params.get('quote')][0];
   const rooms = ['Pine cabin · 2 guests','Valley loft · 3 guests','Cedar suite · 4 guests'];
   let room = 0;
   local('#changeRoom').onclick = () => {

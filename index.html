@@ -351,7 +351,7 @@ footer.site-footer{border-top:1px solid var(--line);padding:64px 0 28px!importan
 </style>
 <link rel="stylesheet" href="premium-design.css">
 <link rel="stylesheet" href="portfolio.css">
-<link rel="stylesheet" href="home-improvements.css">
+<link rel="stylesheet" href="home-improvements.css?v=20261216-showcase">
 <noscript><style>.rv{opacity:1;transform:none}.switcher,.stay-pick button,.burger,#contactForm,.dc-mini-banner-wrap{display:none!important}</style></noscript>
 <link rel="preload" href="ridge.svg" as="image">
 </head>
@@ -444,42 +444,13 @@ footer.site-footer{border-top:1px solid var(--line);padding:64px 0 28px!importan
         <div><b>3 languages</b><span>বাংলা · हिन्दी · English</span></div>
       </div>
     </div>
-    <div class="studio" id="demos" data-studio data-start="web" aria-label="Interactive UI concepts" role="region">
-  <div class="switcher" role="group" aria-label="Choose a UI concept">
-    <button type="button" data-choice="web" aria-pressed="true">Website</button>
-    <button type="button" data-choice="app" aria-pressed="false">App</button>
-    <button type="button" data-choice="tv" aria-pressed="false">Smart TV</button>
-    <button type="button" data-choice="soft" aria-pressed="false">Software</button>
-  </div>
-  <p class="concept-disclosure" style="margin:0 0 10px;color:#cbd5e1;font-size:12px;line-height:1.5">Illustrative UI concepts with sample interactions. Names and data are fictional; these are not live apps or completed client projects.</p>
-  <div class="canvas">
-    <div class="screen scenery" data-sample="web">
-      <div class="mini-brand"><svg width="26" height="23" viewBox="0 0 30 25" aria-hidden="true"><path d="M2 22 11 5l8 17m-5-11 5-9 10 20H1m6-9 4-2 4 2" fill="none" stroke="currentColor" stroke-width="2"/></svg>Hillstead<span>Darjeeling, India</span></div>
-      <div class="scenic-text">A slower<br>kind of stay.</div>
-      <div class="stay-pick"><div><small>Choose a stay</small><strong aria-live="polite" id="roomName">Pine cabin · 2 guests</strong></div><button type="button" id="changeRoom">Next room <span aria-hidden="true">→</span></button></div>
+    <div class="studio studio-showcase" id="demos" aria-label="Business UI concept showcase">
+      <a class="showcase-hero-image" href="ui-showcase/all-businesses.png" target="_blank" rel="noopener" aria-label="Open the full-size UI concept showcase image">
+        <img src="ui-showcase/all-businesses.png" alt="Fifteen illustrative business UI concepts for restaurants, hotels, shops, clinics, schools, salons, gyms, pharmacies, real estate, travel, grocery, billing, Smart TV, clubs and custom apps" width="1672" height="941" fetchpriority="high" decoding="async">
+      </a>
+      <div class="demo-caption"><span>Illustrative business UI concepts</span><a href="ui-concepts.html">Explore each business ↗</a></div>
+      <p class="showcase-note">Open the image for a closer look. Browse each business to see its screens together in a separate PNG.</p>
     </div>
-    <div class="screen visit" data-sample="app" hidden>
-      <div class="visit-brand"><b>+</b> KindCare <span>Clinic app</span></div>
-      <div class="patient"><span>AS</span><div><b>Dr A. Sen</b><small>General medicine · Tomorrow</small></div></div>
-      <strong>Pick a time</strong>
-      <div class="times"><button type="button" aria-pressed="true">9:30 AM</button><button type="button" aria-pressed="false">11:00 AM</button><button type="button" aria-pressed="false">3:30 PM</button></div>
-      <p class="demo-state" role="status">Visit preview · Tomorrow at 9:30 AM</p>
-    </div>
-    <div class="screen channel" data-sample="tv" data-frame="0" hidden>
-      <div class="mini-brand"><b class="tv-logo">▶</b> Ridge TV <span>Nature series</span></div>
-      <div class="tv-info" aria-live="polite"><small>Episode 01 · Hills</small><strong>Afterglow</strong></div>
-      <div class="remote"><button type="button" aria-label="Previous episode">←</button><span>Browse episodes</span><button type="button" aria-label="Next episode">→</button></div>
-    </div>
-    <div class="screen stock" data-sample="soft" hidden>
-      <div class="visit-brand">Stockroom <span>Sales dashboard</span></div>
-      <small>Sales in the last 7 days</small><strong>₹32,400</strong>
-      <div class="spark" aria-hidden="true"><i style="height:50%"></i><i style="height:36%"></i><i style="height:72%"></i><i style="height:60%"></i><i style="height:84%"></i><i style="height:68%"></i><i style="height:92%"></i></div>
-      <div class="inventory"><div><b>Desk lamps</b><span aria-live="polite">12 in stock</span></div><button type="button" aria-label="Remove a lamp">−</button><button type="button" aria-label="Add a lamp">+</button></div>
-    </div>
-  </div>
-  <div class="demo-caption"><span>UI concept preview</span><a data-sample-quote href="#contact">Get a website quote ↗</a></div>
-  <a href="ui-concepts.html" style="display:inline-block;margin-top:12px;color:#9cf0db;font-weight:700;font-size:13px;text-decoration:underline;text-underline-offset:4px">Explore 15 business UI concepts →</a>
-</div>
 
   </div>
 </section>
@@ -893,7 +864,7 @@ function googleTranslateElementInit(){new google.translate.TranslateElement({pag
 <script defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 <script src="analytics-events.js?v=20261216" defer></script>
-<script defer src="portfolio.js"></script>
+<script defer src="portfolio.js?v=20261216-showcase"></script>
 <script defer src="enquiry.js"></script>
 </body>
 </html>

@@ -34,6 +34,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #65
 .hero .stats b{font-size:18px}
 .hero .stats span{display:block;font-size:12px}
 .hero .studio{align-self:center}
+.studio-showcase .showcase-hero-image{display:block;overflow:hidden;border:1px solid #ffffff36;border-radius:18px;box-shadow:0 20px 54px #0005;line-height:0}
+.studio-showcase .showcase-hero-image:hover{border-color:#85e6e1}
+.studio-showcase .showcase-hero-image:focus-visible{outline:3px solid #85e6e1;outline-offset:3px}
+.studio-showcase img{display:block;width:100%;height:auto;aspect-ratio:1672/941}
+.studio-showcase .showcase-note{color:#bfcbe3;font-size:12px;line-height:1.5;margin:10px 0 0}
 #services{padding-top:72px}
 #services .svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 #services .featured-service{grid-column:span 3;display:grid;grid-template-columns:52px 1fr auto;gap:0 20px;align-items:center;background:linear-gradient(110deg,#231d49,#0d2037)}
