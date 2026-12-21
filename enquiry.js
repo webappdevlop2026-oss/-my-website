@@ -7,6 +7,8 @@
   const retry = field('openDraft');
   const service = field('serviceSelect');
   const other = field('customService');
+  const quoteService = {web:'Website Design',app:'Mobile App Development',soft:'Admin Panel / Software',seo:'SEO / Google Business',tv:'Smart TV / OTT App'}[new URLSearchParams(location.search).get('quote')];
+  if (quoteService) service.value = quoteService;
   let savedKey = '';
   let busy = false;
   let draftUrl = '';
@@ -42,6 +44,9 @@
     const raw = field('cfMobile').value.trim();
     const mobile = raw.replace(/[() .-]/g,'');
     const message = field('cfMsg').value.trim();
+    const budget = field('cfBudget').value;
+    const timeline = field('cfTimeline').value;
+    const brief = [message,budget ? 'Budget: '+budget : '',timeline ? 'Timing: '+timeline : ''].filter(Boolean).join('\n');
     const selection = service.value === 'Other Services' ? other.value.trim() : service.value;
     if (!selection) return error(service.value ? other : service,'Please choose or describe a service.');
     if (!name) return error(field('cfName'),'Please enter your name.');
@@ -49,10 +54,10 @@
     const text = [
       'Hi Chandan, I would like a quote for '+selection+'.',
       'Name: '+name, 'Mobile: '+mobile,
-      message ? 'Project: '+message : 'Please share an estimate and timeline.'
+      brief ? 'Project: '+brief : 'Please discuss my requirements and share an estimate and timeline.'
     ].join('\n');
     const url = 'https://wa.me/917549459770?text='+encodeURIComponent(text);
-    const payload = {name, mobile, service:selection, message:message || null};
+    const payload = {name, mobile, service:selection, message:brief || null};
     const key = JSON.stringify(payload);
     busy = true;
     button.disabled = true;
