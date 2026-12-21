@@ -4,10 +4,10 @@
   if (window.agencyTrack) return;
   var measurementId = 'G-9929BK5LN5';
   window.agencyTrack = function (name, details) {
-    if (!['whatsapp_click', 'call_click', 'generate_lead', 'demo_select', 'quote_start'].includes(name)) return;
+    if (!['whatsapp_click', 'call_click', 'generate_lead', 'demo_select', 'quote_start', 'share_click'].includes(name)) return;
     if (typeof window.gtag !== 'function') return;
     var params = {send_to: measurementId, transport_type: 'beacon', page_location: location.origin + location.pathname};
-    ['contact_method', 'lead_source'].forEach(function (key) {
+    ['contact_method', 'lead_source', 'method'].forEach(function (key) {
       if (details && details[key]) params[key] = details[key];
     });
     if (new URLSearchParams(location.search).get('analytics_debug') === '1') params.debug_mode = true;
@@ -17,6 +17,8 @@
     var anchor = event.target.closest && event.target.closest('a[href]');
     if (!anchor) return;
     var href = anchor.getAttribute('href') || '';
+    var shareMethod = anchor.getAttribute('data-share-method');
+    if (shareMethod === 'whatsapp' || shareMethod === 'facebook') window.agencyTrack('share_click', {method:shareMethod});
     if (anchor.hasAttribute('data-quote-link') || anchor.hasAttribute('data-sample-quote')) {
       window.agencyTrack('quote_start',{lead_source:anchor.hasAttribute('data-sample-quote')?'portfolio':'service_page'});
     }
