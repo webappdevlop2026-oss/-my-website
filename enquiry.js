@@ -7,7 +7,7 @@
   const retry = field('openDraft');
   const service = field('serviceSelect');
   const other = field('customService');
-  const quoteService = {web:'Website Design',app:'Mobile App Development',soft:'Admin Panel / Software',seo:'SEO / Google Business',tv:'Smart TV / OTT App'}[new URLSearchParams(location.search).get('quote')];
+  const quoteService = {web:'Website Design',app:'Mobile App Development',soft:'Admin Panel / Software',seo:'SEO / Google Business',tv:'Smart TV / OTT App',ecommerce:'Ecommerce Website',game:'Game Development',marketing:'Digital Marketing',design:'Branding & Design',support:'Maintenance & Support',custom:'Custom Project'}[new URLSearchParams(location.search).get('quote')];
   if (quoteService) service.value = quoteService;
   let savedKey = '';
   let busy = false;
