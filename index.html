@@ -431,6 +431,18 @@ footer.site-footer{border-top:1px solid var(--line);padding:64px 0 28px!importan
 </nav>
 
 <main>
+<!-- Temporary New Year greeting, expires 1 January 2027 at 23:59 IST -->
+<div id="new-year-2027-slot" class="wrap" hidden style="padding-top:16px;padding-bottom:0"></div>
+<script>
+(function () {
+  var now = Date.now();
+  if (now < Date.parse('2027-01-01T00:00:00+05:30') || now >= Date.parse('2027-01-01T23:59:00+05:30')) return;
+  var greeting = document.createElement('script');
+  greeting.src = '/new-year-2027.js';
+  greeting.async = true;
+  document.head.appendChild(greeting);
+}());
+</script>
 <!-- HERO -->
 <section class="hero" id="home" aria-label="Website and app development services">
   <div class="wrap">
