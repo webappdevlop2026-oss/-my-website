@@ -59,11 +59,11 @@ footer{border-top:1px solid var(--line);padding:32px 16px 90px;text-align:center
 
 <header>
   <div class="nav">
-    <a class="brand" href="index.html"><div class="logo">CD</div><div><h2 class="gradient">Template Store</h2><p>by Chandan Das • Website & App Templates</p></div></a>
-    <nav class="nav-links"><a href="index.html">Home</a><a href="#templates">Templates</a><a href="#how">How it works</a><a href="tools.html">Free Tools</a><a href="index.html#contact">Contact</a></nav>
+    <a class="brand" href="/"><div class="logo">CD</div><div><h2 class="gradient">Template Store</h2><p>by Chandan Das • Website & App Templates</p></div></a>
+    <nav class="nav-links"><a href="/">Home</a><a href="#templates">Templates</a><a href="#how">How it works</a><a href="tools.html">Free Tools</a><a href="/#contact">Contact</a></nav>
     <a class="nav-cta" href="tel:+919735474770">📞 9735474770</a><button class="hamb" onclick="toggleMenu()">☰</button>
   </div>
-  <div class="mobile-menu" id="mobileMenu"><a href="index.html">🏠 Main Website</a><a href="#templates" onclick="toggleMenu()">🛒 Templates</a><a href="#how" onclick="toggleMenu()">🚀 How it works</a><a href="tools.html">🛠️ Free Tools</a><a href="tel:+919735474770">📞 Call Now</a></div>
+  <div class="mobile-menu" id="mobileMenu"><a href="/">🏠 Main Website</a><a href="#templates" onclick="toggleMenu()">🛒 Templates</a><a href="#how" onclick="toggleMenu()">🚀 How it works</a><a href="tools.html">🛠️ Free Tools</a><a href="tel:+919735474770">📞 Call Now</a></div>
 </header>
 <section class="hero">
   <div><div class="chip">🟢 E-commerce style website store</div><h1>Choose a website template. <span class="gradient">Launch it with your business details.</span></h1><p>Explore live demos and compare features and prices. Once you choose a template, I’ll adapt it to your brand, services and contact details.</p><div class="hero-actions"><a class="btn primary" href="#templates">🛒 Browse Templates</a><a class="btn secondary" href="https://wa.me/917549459770?text=Hello%20Chandan%20Das%2C%20I%20want%20a%20ready-made%20website">💬 WhatsApp Enquiry</a></div></div>
@@ -101,7 +101,7 @@ footer{border-top:1px solid var(--line);padding:32px 16px 90px;text-align:center
 </main>
 <section class="steps" id="how"><h2 class="gradient">How Customer Will Buy</h2><div class="step-grid"><div class="step glass"><b>1</b><h3>Demo Check</h3><p>Open a live demo from any template card.</p></div><div class="step glass"><b>2</b><h3>Buy Now</h3><p>Share your business name, phone number, address, logo and other details.</p></div><div class="step glass"><b>3</b><h3>Payment Confirm</h3><p>Send your payment receipt to confirm the order.</p></div><div class="step glass"><b>4</b><h3>Customize & Delivery</h3><p>I’ll customise your template and deliver the website.</p></div></div></section>
 
-<footer><b>Digital Agency by Chandan Das</b><br>Dubrajpur, Birbhum, West Bengal · Call: 9735474770 · WhatsApp: 7549459770<br><br><a href="index.html">← Back to Main Website</a>
+<footer><b>Digital Agency by Chandan Das</b><br>Dubrajpur, Birbhum, West Bengal · Call: 9735474770 · WhatsApp: 7549459770<br><br><a href="/">← Back to Main Website</a>
 <section class="why-us" style="padding:60px 20px;text-align:center">
 <h2>Why Choose Our Template Store?</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;max-width:1100px;margin:30px auto">
@@ -115,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:32px 16px 90px;text-align:center
 <div>✅ 1 Year Technical Support</div>
 </div></section>
 </footer>
-<a class="floating-wa" href="https://wa.me/917549459770?text=Hello%20Chandan%20Das">💬</a><nav class="bottom-nav"><a href="index.html"><b>🏠</b>Home</a><a class="active" href="store.html"><b>🛒</b>Store</a><a href="#templates"><b>🔎</b>Search</a><a href="tel:+919735474770"><b>📞</b>Call</a></nav>
+<a class="floating-wa" href="https://wa.me/917549459770?text=Hello%20Chandan%20Das">💬</a><nav class="bottom-nav"><a href="/"><b>🏠</b>Home</a><a class="active" href="store.html"><b>🛒</b>Store</a><a href="#templates"><b>🔎</b>Search</a><a href="tel:+919735474770"><b>📞</b>Call</a></nav>
 <div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
 <script>
 const WHATSAPP='917549459770';
@@ -169,7 +169,7 @@ function resetFilters(){activeCat='All';document.getElementById('searchInput').v
 function renderCats(){document.getElementById('categoryList').innerHTML=categories().map(c=>`<button class="cat-btn ${c===activeCat?'active':''}" onclick="activeCat='${c}';renderCats();renderProducts()">${c==='All'?'✨':icon(c)} ${c}</button>`).join('')}
 function icon(c){return {Business:'🏢','E-commerce':'🛒',Education:'🏫',Portal:'📰',Services:'🧰',Food:'🍽️',Medical:'⚕️',Marketplace:'🏪',Apps:'📱',Software:'🧮'}[c]||'📁'}
 function filtered(){let q=document.getElementById('searchInput').value.toLowerCase().trim();let arr=products.filter(p=>(activeCat==='All'||p.cat===activeCat)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)||p.features.join(' ').toLowerCase().includes(q)));let s=document.getElementById('sortSelect').value;if(s==='new')arr.sort((a,b)=>(b.new?1:0)-(a.new?1:0));return arr}
-function renderProducts(){let arr=filtered();document.getElementById('emptyBox').style.display=arr.length?'none':'block';document.getElementById('productGrid').innerHTML=arr.map(p=>`<article class="product glass"><div class="thumb"><span class="tag">${p.tag}</span>${p.img?`<img src="${p.img}" alt="${p.name} preview">`:p.emoji}</div><div class="body"><div class="small">${p.cat}</div><h3>${p.name}</h3><div class="rating">★★★★★ <span style="color:#cbd5e1">(${p.rating})</span></div><p class="desc">${p.desc}</p><div class="features">${p.features.map(f=>`<span>✅ ${f}</span>`).join('')}</div><div class="card-actions"><button class="btn secondary" onclick="viewDemo(${p.id})">👁 Live Demo</button><button class="btn primary" onclick="openBuy(${p.id})">🛒 Buy Now</button><button class="btn secondary full" onclick="whatsappProduct(${p.id})">💬 WhatsApp Enquiry</button></div></div></article>`).join('')}
+function renderProducts(){let arr=filtered();document.getElementById('emptyBox').style.display=arr.length?'none':'block';document.getElementById('productGrid').innerHTML=arr.map(p=>`<article class="product glass"><div class="thumb"><span class="tag">${p.tag}</span>${p.img?`<img src="${p.img}" alt="${p.name} preview" loading="lazy" decoding="async">`:p.emoji}</div><div class="body"><div class="small">${p.cat}</div><h3>${p.name}</h3><div class="rating">★★★★★ <span style="color:#cbd5e1">(${p.rating})</span></div><p class="desc">${p.desc}</p><div class="features">${p.features.map(f=>`<span>✅ ${f}</span>`).join('')}</div><div class="card-actions"><button class="btn secondary" onclick="viewDemo(${p.id})">👁 Live Demo</button><button class="btn primary" onclick="openBuy(${p.id})">🛒 Buy Now</button><button class="btn secondary full" onclick="whatsappProduct(${p.id})">💬 WhatsApp Enquiry</button></div></div></article>`).join('')}
 function getProduct(id){return products.find(p=>p.id===id)}
 function openOverlay(html){document.getElementById('modal').innerHTML=html;document.getElementById('overlay').classList.add('show')}
 function closeOverlay(){document.getElementById('overlay').classList.remove('show')}

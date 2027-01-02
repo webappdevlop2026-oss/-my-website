@@ -50,19 +50,19 @@
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MRSNF9KC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <header class="topbar"><div class="wrap"><a class="brand" href="index.html"><span>CD</span>Chandan Das</a><nav class="toplinks" aria-label="Main navigation"><a href="index.html">Home</a><a href="#gallery">Browse designs</a><a class="contactlink" href="index.html#contact">Contact ↗</a></nav></div></header>
+  <header class="topbar"><div class="wrap"><a class="brand" href="/"><span>CD</span>Chandan Das</a><nav class="toplinks" aria-label="Main navigation"><a href="/">Home</a><a href="#gallery">Browse designs</a><a class="contactlink" href="/#contact">Contact ↗</a></nav></div></header>
   <main>
-    <section class="intro"><div class="wrap"><span class="eyebrow">Explore the possibilities</span><h1>Beautiful UI ideas for <em>your kind of business.</em></h1><p>Choose a business type to see its screens together in one image. Open the full-size PNG to inspect the details, then tell us what you would like for your own project.</p><div class="honesty"><strong>Illustrative designs:</strong> The app brands, screen content and figures are illustrative examples; the agency contact number is real. These screens show visual direction, not finished apps, live bookings or completed client projects.</div></div></section>
+    <section class="intro"><div class="wrap"><span class="eyebrow">Explore the possibilities</span><h1>Beautiful UI ideas for <em>your kind of business.</em></h1><p>Choose a business type to see its screens together in one image. Open the full-size image to inspect the details, then tell me what you would like for your own project.</p><div class="honesty"><strong>Illustrative designs:</strong> The app brands, screen content and figures are illustrative examples; the agency contact number is real. These screens show visual direction, not finished apps, live bookings or completed client projects.</div></div></section>
     <section class="gallery wrap" id="gallery" aria-labelledby="gallery-title"><div class="toolbar"><h2 id="gallery-title">Explore by business type</h2><input class="search" id="search" type="search" placeholder="Search restaurant, clinic, shop…" aria-label="Search business types"></div>
       <div class="filters" role="group" aria-label="Filter concepts"><button type="button" data-filter="all" aria-pressed="true">All designs</button><button type="button" data-filter="website" aria-pressed="false">Websites</button><button type="button" data-filter="app" aria-pressed="false">Apps</button><button type="button" data-filter="software" aria-pressed="false">Software</button><button type="button" data-filter="tv" aria-pressed="false">Smart TV</button></div>
-      <div class="cards" id="cards" aria-label="Business concepts"></div><p class="empty" id="empty">No matching design yet. Tell us your business type and we can discuss a custom concept.</p>
-      <section class="viewer" id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><div><span class="eyebrow" id="viewer-kind">Website concept</span><h2 id="viewer-title">Restaurant & Café</h2><p id="viewer-sub">Six illustrative screens in one PNG.</p></div><a class="full-link" id="open-png" href="ui-showcase/restaurant.webp" target="_blank" rel="noopener">Open full-size PNG ↗</a></div>
+      <div class="cards" id="cards" aria-label="Business concepts"></div><p class="empty" id="empty">No matching design yet. Tell me your business type and we can discuss a custom concept.</p>
+      <section class="viewer" id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><div><span class="eyebrow" id="viewer-kind">Website concept</span><h2 id="viewer-title">Restaurant & Café</h2><p id="viewer-sub">Six illustrative screens in one image.</p></div><a class="full-link" id="open-png" href="ui-showcase/restaurant.webp" target="_blank" rel="noopener">Open full-size image ↗</a></div>
         <div class="stage"><a class="image-link" id="image-link" href="ui-showcase/restaurant.webp" target="_blank" rel="noopener" aria-label="Open full-size Restaurant and Café image"><img loading="lazy" class="showcase-image" id="showcase-image" src="ui-showcase/restaurant.webp" alt="Restaurant app UI concept showing six screens in one image" width="1672" height="941" decoding="async"></a><p class="image-caption">One image shows the main screens for this business. Click to enlarge.</p></div>
-        <div class="viewer-foot"><p>Illustrative UI concept only. The screens inside the PNG are examples, not a live app or completed client project. Call 9735474770 or WhatsApp 7549459770 to discuss your own design.</p><a class="quote" href="tel:+919735474770" data-contact-source="ui_concepts">Call 9735474770 ↗</a><a id="quote" class="quote" href="https://wa.me/917549459770" target="_blank" rel="noopener">Discuss this design on WhatsApp ↗</a></div>
+        <div class="viewer-foot"><p>Illustrative UI concept only. The screens inside the image are examples, not a live app or completed client project. Call 9735474770 or WhatsApp 7549459770 to discuss your own design.</p><a class="quote" href="tel:+919735474770" data-contact-source="ui_concepts">Call 9735474770 ↗</a><a id="quote" class="quote" href="https://wa.me/917549459770" target="_blank" rel="noopener">Discuss this design on WhatsApp ↗</a></div>
       </section>
     </section>
   </main>
-  <footer class="end wrap"><span>© 2026 Digital Agency by Chandan Das</span><span>Website · Android app · Smart TV · Custom software</span><a href="index.html">Back to home ↑</a></footer>
+  <footer class="end wrap"><span>© 2026 Digital Agency by Chandan Das</span><span>Website · Android app · Smart TV · Custom software</span><a href="/">Back to home ↑</a></footer>
   <script>
   (()=>{
     const concepts=[
@@ -91,16 +91,16 @@
       const title=document.createElement('span');title.className='mini-title';title.textContent='6-screen preview';thumb.append(title);
       const glyph=document.createElement('span');glyph.className='glyph';glyph.setAttribute('aria-hidden','true');glyph.textContent=item.icon;thumb.append(glyph);
       const info=document.createElement('div');info.className='card-meta';
-      const name=document.createElement('b');name.textContent=item.name;const type=document.createElement('small');type.textContent=kindLabel[item.kind];const view=document.createElement('span');view.textContent='View all screens in one PNG →';info.append(name,type,view);button.append(thumb,info);
+      const name=document.createElement('b');name.textContent=item.name;const type=document.createElement('small');type.textContent=kindLabel[item.kind];const view=document.createElement('span');view.textContent='View all screens in one image →';info.append(name,type,view);button.append(thumb,info);
       button.addEventListener('click',()=>{show(item);viewer.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});cards.append(button);
     }
     function show(item){selected=item;for(const card of cards.children)card.setAttribute('aria-pressed',String(card.dataset.id===item.id));
       $('viewer-kind').textContent=kindLabel[item.kind];$('viewer-title').textContent=item.name;
-      $('viewer-sub').textContent='Six illustrative app screens together in one PNG.';
-      const imagePath=`ui-showcase/${item.id}.png`;
-      const image=$('showcase-image');image.src=imagePath;image.alt=`${item.name} app UI concept showing six illustrative screens in one PNG`;
+      $('viewer-sub').textContent='Six illustrative app screens together in one image.';
+      const imagePath=`ui-showcase/${item.id}.webp`;
+      const image=$('showcase-image');image.src=imagePath;image.alt=`${item.name} app UI concept showing six illustrative screens in one image`;
       $('open-png').href=imagePath;$('image-link').href=imagePath;
-      $('image-link').setAttribute('aria-label',`Open full-size ${item.name} PNG`);
+      $('image-link').setAttribute('aria-label',`Open full-size ${item.name} image`);
       $('quote').href='https://wa.me/917549459770?text='+encodeURIComponent(`Hello Chandan Das, I saw the ${item.name} UI concept on your website. I would like to discuss a design for my business.`);
     }
     function applyFilter(){const query=search.value.trim().toLowerCase();let visible=0;for(const card of cards.children){const item=concepts.find(c=>c.id===card.dataset.id);card.hidden=(filter!=='all'&&item.kind!==filter)||!`${item.name} ${item.brand} ${item.kind}`.toLowerCase().includes(query);if(!card.hidden)visible++}empty.classList.toggle('show',!visible)}

@@ -2,6 +2,61 @@
     "$schema": "https://openapi.vercel.sh/vercel.json",
     "redirects": [
         {
+            "source": "/website-designer-delhi.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-mumbai.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-kolkata.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-bangalore.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-hyderabad.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-chennai.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-pune.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-ahmedabad.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-jaipur.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/website-designer-lucknow.html",
+            "destination": "/freelance-website-app-developer-india.html",
+            "statusCode": 301
+        },
+        {
+            "source": "/index.html",
+            "destination": "/",
+            "statusCode": 301
+        },
+        {
             "source": "/central-admin",
             "destination": "/",
             "permanent": false

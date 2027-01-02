@@ -160,6 +160,11 @@ section{padding:96px 0}
 
 /* services */
 .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.core-services{grid-template-columns:repeat(3,minmax(0,1fr))}
+.other-services{margin-top:27px;border:1px solid var(--line2);border-radius:18px;padding:18px}
+.other-services>summary{cursor:pointer;font-weight:800;font-size:20px;color:var(--text)}
+.other-services>summary span{float:right}
+@media(max-width:900px){.core-services{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.core-services{grid-template-columns:1fr}}
 .svc{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px 22px;transition:border-color .25s,transform .25s,background .25s;display:flex;flex-direction:column}
 .svc:hover{border-color:rgba(124,92,255,.45);transform:translateY(-4px);background:var(--surface2)}
 .svc .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:19px;margin-bottom:20px;background:rgba(124,92,255,.13);color:#b3a3ff}
@@ -373,23 +378,12 @@ footer.site-footer{border-top:1px solid var(--line);padding:64px 0 28px!importan
         <div class="dd-menu">
           <a href="#services"><div><b>All Services</b><span>See every service in one place</span></div></a>
           <a href="website-development-west-bengal.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20"/></svg></i><div><b>Website Design</b><span>Business & portfolio websites</span></div></a>
-          <a href="ecommerce-website-birbhum.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h3l3 12h11l3-9H6M10 20a1 1 0 1 0-2 0 1 1 0 1 0 2 0m10 0a1 1 0 1 0-2 0 1 1 0 1 0 2 0"/></svg></i><div><b>Ecommerce Website</b><span>Online store with UPI payment</span></div></a>
           <a href="mobile-app-development-west-bengal.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 5h4m-3 14h2"/></svg></i><div><b>Mobile App</b><span>Android apps for your business</span></div></a>
           <a href="business-software-development-west-bengal.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19a10 10 0 1 1 18 0H3m9-6 5-6M5 12h1m1-5 1 1m4-4v1m6 7h1"/></svg></i><div><b>Admin Panel & Software</b><span>Dashboards, CRM, custom tools</span></div></a>
-          <a href="smart-tv-ott-app-development-india.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v14H2ZM8 21h8M10 8l6 3-6 3Z"/></svg></i><div><b>Smart TV &amp; OTT</b><span>Apps for video and live channels</span></div></a>
-          <a href="freelance-website-app-developer-india.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5m6-2v16m6-14v16"/></svg></i><div><b>All India</b><span>Work with me remotely</span></div></a>
-          <a href="billing-software-dubrajpur.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5V2m9 0v6h5M8 12h8m-8 4h6M8 7h2"/></svg></i><div><b>Billing Software</b><span>GST invoice & shop billing</span></div></a>
-          <a href="game-development-india.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h8q4 0 5 6l1 5q0 4-4 1l-3-3H9l-3 3q-4 3-4-1l1-5q1-6 5-6M8 9v4m-2-2h4m6-1h.1m2 2h.1"/></svg></i><div><b>Game Development</b><span>2D, 3D, Android & Web Games</span></div></a>
-          <a href="seo-service-birbhum.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0m-2 6 6 6M6 13v-3m4 3V6m4 7V8"/></svg></i><div><b>SEO Service</b><span>Rank on Google locally</span></div></a>
-          <a href="digital-marketing-dubrajpur.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10h5l12-6v16L8 15H3Zm5 0v5m-3 0 1 6h3l-1-6"/></svg></i><div><b>Digital Marketing</b><span>Social media & promotion</span></div></a>
-          <a href="branding-design-west-bengal.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20c1 0 2-1 2-2 0-1-1-1-1-2s1-2 2-2h3a4 4 0 0 0 4-4c0-5-4-10-10-10M7 11h.01M10 7h.01M15 7h.01"/></svg></i><div><b>Branding &amp; Design</b><span>Logo, posters &amp; social posts</span></div></a>
-          <a href="website-app-maintenance-support.html"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 7a4 4 0 0 0 5 5l3 3-7 7-3-3a4 4 0 0 0-5-5L2 9l7-7 3 3a4 4 0 0 0 2 2"/></svg></i><div><b>Maintenance &amp; Support</b><span>Updates, fixes &amp; backups</span></div></a>
-          
         </div>
       </div>
       <a href="ui-concepts.html">UI Concepts</a>
       <a href="#work">Industries</a>
-      <a href="#process">Process</a>
       <a href="#about">About</a>
       <a href="blog-articles.html">Blog</a>
       <a href="#contact">Contact</a>
@@ -408,17 +402,9 @@ footer.site-footer{border-top:1px solid var(--line);padding:64px 0 28px!importan
   <a href="#home">Home <i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></i></a>
   <a href="#services">All Services <i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></i></a>
   <a class="sub" href="website-development-west-bengal.html">Website Design</a>
-  <a class="sub" href="ecommerce-website-birbhum.html">Ecommerce Website</a>
   <a class="sub" href="mobile-app-development-west-bengal.html">Android &amp; iOS App</a>
-  <a class="sub" href="smart-tv-ott-app-development-india.html">Smart TV &amp; OTT Apps</a>
   <a class="sub" href="business-software-development-west-bengal.html">Custom Software</a>
   <a href="ui-concepts.html">UI Concepts</a>
-  <a class="sub" href="game-development-india.html">Game Development</a>
-  <a class="sub" href="billing-software-dubrajpur.html">Billing Software</a>
-  <a class="sub" href="seo-service-birbhum.html">SEO Service</a>
-  <a class="sub" href="digital-marketing-dubrajpur.html">Digital Marketing</a>
-  <a class="sub" href="branding-design-west-bengal.html">Logo &amp; Branding Design</a>
-  <a class="sub" href="website-app-maintenance-support.html">Maintenance &amp; Support</a>
   <a href="#work">Industries <i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></i></a>
   <a href="#about">About <i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></i></a>
   <a href="store.html">Store <i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></i></a>
@@ -449,16 +435,18 @@ footer.site-footer{border-top:1px solid var(--line);padding:64px 0 28px!importan
 <section class="hero" id="home" aria-label="Website and app development services">
   <div class="wrap">
     <div>
-      <h1>Hi, I'm <span class="grad" style="white-space:nowrap">Chandan Das</span></h1>
-      <p style="font-size:clamp(20px,2.2vw,28px);line-height:1.3;text-wrap:balance;margin-bottom:14px"><strong>Independent Website, App &amp; Software Developer</strong></p>
+      <p style="font-size:clamp(20px,2.2vw,28px);font-weight:800;margin-bottom:12px">Hi, I'm <span class="grad" style="white-space:nowrap">Chandan Das</span></p>
+      <h1 style="font-size:clamp(32px,4.4vw,52px);line-height:1.12;text-wrap:balance;margin:0 0 16px">Independent Website, App &amp; Software Developer</h1>
       <p class="sub">Work Directly With Your Developer — Available Across India.</p>
+      <p class="sub" style="font-size:16px;margin-top:10px">Business websites, Android and iOS apps, and custom software for shops, services and growing businesses. Discuss your requirements online by phone or WhatsApp.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" data-contact-source="homepage_hero" href="tel:+919735474770">Call for an estimate · 9735474770</a>
+        <a class="btn btn-wa" data-contact-source="homepage_hero" href="https://wa.me/917549459770?text=Hi%20Chandan%2C%20I%27d%20like%20to%20discuss%20my%20project.">WhatsApp for a quote</a>
         <a class="btn btn-ghost" href="#contactForm" data-quote-link>Get a free quote <span class="chevron" aria-hidden="true">→</span></a>
       </div>
       <a href="freelance-website-app-developer-india.html" style="display:inline-block;margin-top:18px;text-decoration:underline;text-underline-offset:4px">Compare website, app and software options across India →</a>
       <div class="stats">
-        <div><b>3–7 days</b><span>Typical small website</span></div>
+        <div><b>3–7 days</b><span>Typical small website, subject to scope</span></div>
         <div><b>1:1</b><span>Talk to the developer</span></div>
         <div><b>3 languages</b><span>বাংলা · हिन्दी · English</span></div>
       </div>
@@ -549,20 +537,24 @@ show(/^hi/.test(navigator.language)?0:/^bn/.test(navigator.language)?1:2,true);
 <section id="services">
   <div class="wrap">
     <div class="sec-head rv">
-      <div><span class="eyebrow">Services</span><h2 class="h2">All digital services<br>in one place</h2></div>
-      <p class="lead">Explore websites, apps, online stores, software, games, marketing, design and ongoing support. Choose a service or tell me about a custom project.</p>
+      <div><span class="eyebrow">Core services</span><h2 class="h2">Website, app and<br>software development</h2></div>
+      <p class="lead">Choose the main service your business needs. Other digital services remain available below.</p>
     </div>
-    <div class="svc-grid">
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=web#contactForm" aria-label="Discuss Website Development project"><img src="service-images/01_Website_Development.webp" alt="Website Development service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Website Development</h3><p>Business websites, landing pages, portfolios, booking sites and multilingual pages.</p><ul class="svc-points"><li>Domain, hosting and SSL setup</li><li>Contact forms, WhatsApp and enquiry flows</li><li>Website migration and launch</li></ul><div class="svc-links"><a href="website-development-west-bengal.html">Website service →</a><a class="svc-quote" data-quote-link href="/?quote=web#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=app#contactForm" aria-label="Discuss App Development project"><img src="service-images/02_App_Development.webp" alt="App Development service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>App Development</h3><p>Android, iOS and Smart TV apps planned around your business workflow.</p><ul class="svc-points"><li>Booking, ordering and delivery apps</li><li>Admin panel and notifications</li><li>Smart TV / OTT app and publishing support</li></ul><div class="svc-links"><a href="mobile-app-development-west-bengal.html">Mobile apps →</a><a href="smart-tv-ott-app-development-india.html">Smart TV apps →</a><a class="svc-quote" data-quote-link href="/?quote=app#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=ecommerce#contactForm" aria-label="Discuss E-Commerce project"><img src="service-images/03_E_Commerce.webp" alt="E-Commerce service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>E-Commerce</h3><p>Online shops that help customers browse, order and pay.</p><ul class="svc-points"><li>Product catalogue and cart</li><li>UPI or payment gateway integration</li><li>Orders, stock and customer management</li></ul><div class="svc-links"><a href="ecommerce-website-birbhum.html">E-commerce service →</a><a class="svc-quote" data-quote-link href="/?quote=ecommerce#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=soft#contactForm" aria-label="Discuss Custom Software &amp; Admin Panels project"><img src="service-images/04_Custom_Software_Admin_Panels.webp" alt="Custom Software &amp; Admin Panels service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Custom Software &amp; Admin Panels</h3><p>Practical tools for day-to-day work and business reporting.</p><ul class="svc-points"><li>Billing, inventory and CRM</li><li>Booking systems and dashboards</li><li>API, email and SMS integrations</li></ul><div class="svc-links"><a href="business-software-development-west-bengal.html">Business software →</a><a href="billing-software-dubrajpur.html">Billing software →</a><a class="svc-quote" data-quote-link href="/?quote=soft#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=game#contactForm" aria-label="Discuss Game Development project"><img src="service-images/05_Game_Development.webp" alt="Game Development service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Game Development</h3><p>Interactive games for web and mobile, scoped to your idea.</p><ul class="svc-points"><li>Casual and puzzle games</li><li>Educational and brand games</li><li>Gameplay, UI and publishing plan</li></ul><div class="svc-links"><a href="game-development-india.html">Game development details →</a><a class="svc-quote" data-quote-link href="/?quote=game#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=seo#contactForm" aria-label="Discuss Digital Marketing &amp; SEO project"><img src="service-images/06_Digital_Marketing_SEO.webp" alt="Digital Marketing &amp; SEO service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Digital Marketing &amp; SEO</h3><p>Help customers discover your business and measure enquiries.</p><ul class="svc-points"><li>Google Business Profile and local SEO</li><li>Social media content and campaigns</li><li>Search Console, Analytics and lead tracking</li></ul><div class="svc-links"><a href="seo-service-birbhum.html">SEO service →</a><a href="digital-marketing-dubrajpur.html">Digital marketing →</a><a class="svc-quote" data-quote-link href="/?quote=seo#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=design#contactForm" aria-label="Discuss Branding &amp; Design project"><img src="service-images/07_Branding_Design.webp" alt="Branding &amp; Design service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Branding &amp; Design</h3><p>Visual identity and creative materials for your business.</p><ul class="svc-points"><li>Logo, posters and social graphics</li><li>Visiting cards and marketing designs</li><li>Website and app UI concepts</li></ul><div class="svc-links"><a href="branding-design-west-bengal.html">Logo &amp; poster design →</a><a href="digital-visiting-card-dubrajpur.html">Digital visiting card →</a><a href="ui-concepts.html">UI concepts →</a><a class="svc-quote" data-quote-link href="/?quote=design#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=support#contactForm" aria-label="Discuss Maintenance &amp; Support project"><img src="service-images/08_Maintenance_Support.webp" alt="Maintenance &amp; Support service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Maintenance &amp; Support</h3><p>Keep an existing website or app working after launch.</p><ul class="svc-points"><li>Bug fixes, updates and speed work</li><li>Backups, security and hosting help</li><li>Training and project handover</li></ul><div class="svc-links"><a href="website-app-maintenance-support.html">Maintenance plans →</a><a class="svc-quote" data-quote-link href="/?quote=support#contactForm">Discuss your project →</a></div></article>
-      <article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=custom#contactForm" aria-label="Discuss Custom Projects project"><img src="service-images/09_Custom_Projects.webp" alt="Custom Projects service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Custom Projects</h3><p>Tell me your idea and we can plan the features, scope and quotation.</p><ul class="svc-points"><li>Business-specific workflows</li><li>Integrations and automation</li><li>Website, app and software combinations</li></ul><div class="svc-links"><a class="svc-quote" data-quote-link href="/?quote=custom#contactForm">Discuss your project →</a></div></article>
+    <div class="svc-grid core-services">
+<article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=web#contactForm" aria-label="Discuss Website Development project"><img src="service-images/01_Website_Development.webp" alt="Website Development service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Website Development</h3><p>Business websites, landing pages, portfolios, booking sites and multilingual pages.</p><ul class="svc-points"><li>Domain, hosting and SSL setup</li><li>Contact forms, WhatsApp and enquiry flows</li><li>Website migration and launch</li></ul><div class="svc-links"><a href="website-development-west-bengal.html">Website service →</a><a class="svc-quote" data-quote-link href="/?quote=web#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=app#contactForm" aria-label="Discuss App Development project"><img src="service-images/02_App_Development.webp" alt="App Development service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>App Development</h3><p>Android, iOS and Smart TV apps planned around your business workflow.</p><ul class="svc-points"><li>Booking, ordering and delivery apps</li><li>Admin panel and notifications</li><li>Smart TV / OTT app and publishing support</li></ul><div class="svc-links"><a href="mobile-app-development-west-bengal.html">Mobile apps →</a><a href="smart-tv-ott-app-development-india.html">Smart TV apps →</a><a class="svc-quote" data-quote-link href="/?quote=app#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><a class="svc-media" data-quote-link href="/?quote=soft#contactForm" aria-label="Discuss Custom Software &amp; Admin Panels project"><img src="service-images/04_Custom_Software_Admin_Panels.webp" alt="Custom Software &amp; Admin Panels service by Chandan Das" width="512" height="512" loading="lazy" decoding="async"></a><h3>Custom Software &amp; Admin Panels</h3><p>Practical tools for day-to-day work and business reporting.</p><ul class="svc-points"><li>Billing, inventory and CRM</li><li>Booking systems and dashboards</li><li>API, email and SMS integrations</li></ul><div class="svc-links"><a href="business-software-development-west-bengal.html">Business software →</a><a href="billing-software-dubrajpur.html">Billing software →</a><a class="svc-quote" data-quote-link href="/?quote=soft#contactForm">Discuss your project →</a></div></article>
     </div>
+    <details class="other-services" open>
+      <summary>Additional digital services <span aria-hidden="true">+</span></summary>
+      <p class="lead" style="margin:12px 0 18px">Explore online stores, games, marketing, branding, support and custom projects.</p>
+      <div class="svc-grid"><article class="svc rv"><h3>E-Commerce</h3><p>Online shops that help customers browse, order and pay.</p><ul class="svc-points"><li>Product catalogue and cart</li><li>UPI or payment gateway integration</li><li>Orders, stock and customer management</li></ul><div class="svc-links"><a href="ecommerce-website-birbhum.html">E-commerce service →</a><a class="svc-quote" data-quote-link href="/?quote=ecommerce#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><h3>Game Development</h3><p>Interactive games for web and mobile, scoped to your idea.</p><ul class="svc-points"><li>Casual and puzzle games</li><li>Educational and brand games</li><li>Gameplay, UI and publishing plan</li></ul><div class="svc-links"><a href="game-development-india.html">Game development details →</a><a class="svc-quote" data-quote-link href="/?quote=game#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><h3>Digital Marketing &amp; SEO</h3><p>Help customers discover your business and measure enquiries.</p><ul class="svc-points"><li>Google Business Profile and local SEO</li><li>Social media content and campaigns</li><li>Search Console, Analytics and lead tracking</li></ul><div class="svc-links"><a href="seo-service-birbhum.html">SEO service →</a><a href="digital-marketing-dubrajpur.html">Digital marketing →</a><a class="svc-quote" data-quote-link href="/?quote=seo#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><h3>Branding &amp; Design</h3><p>Visual identity and creative materials for your business.</p><ul class="svc-points"><li>Logo, posters and social graphics</li><li>Visiting cards and marketing designs</li><li>Website and app UI concepts</li></ul><div class="svc-links"><a href="branding-design-west-bengal.html">Logo &amp; poster design →</a><a href="digital-visiting-card-dubrajpur.html">Digital visiting card →</a><a href="ui-concepts.html">UI concepts →</a><a class="svc-quote" data-quote-link href="/?quote=design#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><h3>Maintenance &amp; Support</h3><p>Keep an existing website or app working after launch.</p><ul class="svc-points"><li>Bug fixes, updates and speed work</li><li>Backups, security and hosting help</li><li>Training and project handover</li></ul><div class="svc-links"><a href="website-app-maintenance-support.html">Maintenance plans →</a><a class="svc-quote" data-quote-link href="/?quote=support#contactForm">Discuss your project →</a></div></article>
+<article class="svc rv"><h3>Custom Projects</h3><p>Tell me your idea and we can plan the features, scope and quotation.</p><ul class="svc-points"><li>Business-specific workflows</li><li>Integrations and automation</li><li>Website, app and software combinations</li></ul><div class="svc-links"><a class="svc-quote" data-quote-link href="/?quote=custom#contactForm">Discuss your project →</a></div></article></div>
+    </details>
   </div>
 </section>
 
@@ -612,10 +604,10 @@ show(/^hi/.test(navigator.language)?0:/^bn/.test(navigator.language)?1:2,true);
     <div>
       <span class="eyebrow">About</span>
       <h2 class="h2 rv">You talk directly to the developer who builds your project</h2>
-      <p class="lead rv">I work from Dubrajpur, Birbhum, West Bengal. You speak directly with me from the first call to launch. We can review designs on WhatsApp and agree on features, costs and delivery dates before development begins.</p>
+      <p class="lead rv">I work from Dubrajpur, Birbhum, West Bengal. You speak directly with me from the first call to launch. We can review designs on WhatsApp and agree on features, costs and delivery dates before development begins.</p><p class="rv" style="margin:14px 0">You can <a href="ui-concepts.html" style="text-decoration:underline">view illustrative design concepts</a> and read my <a href="client-reviews.html" style="text-decoration:underline">client review and permission policy</a>. I do not label design samples as completed client projects.</p><div class="rv" style="border:1px solid var(--line2);border-radius:14px;padding:16px;margin:18px 0"><h3 style="margin:0 0 8px">Live example: my own business website</h3><p>Explore two working tools on this website: the <a href="/mobile-app-development-cost-india.html" style="text-decoration:underline">app project brief builder</a> and <a href="/tools.html" style="text-decoration:underline">business tools</a>. These are live features of my own website, not client testimonials or claims of results.</p></div>
       <div class="why">
         <div class="rv"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h13v10H7l-4 3V4m7 13v1h7l4 3V10h-2"/></svg></i><b>No middleman</b><span>Discuss every detail directly on WhatsApp or call.</span></div>
-        <div class="rv"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M1 12Q12-4 23 12 12 28 1 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg></i><b>Preview before payment</b><span>See a working demo and request changes before final delivery.</span></div>
+        <div class="rv"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M1 12Q12-4 23 12 12 28 1 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg></i><b>Review before delivery</b><span>Review agreed project screens and request changes within the written scope before final delivery.</span></div>
         <div class="rv"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H4v18h14v-4M7 8h5m-5 4h3m2 5 1-4 7-7 2 2-7 8-3 1"/></svg></i><b>Clear quotation</b><span>A custom quotation based on your project scope, with charges explained before work begins.</span></div>
         <div class="rv"><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14V11a9 9 0 1 1 18 0v7q0 4-9 4M3 12h4v6H3zM21 12h-4v6h4"/></svg></i><b>Support after launch</b><span>One month of minor post-launch support; additional updates and maintenance are agreed separately.</span></div>
       </div>
@@ -671,18 +663,7 @@ show(/^hi/.test(navigator.language)?0:/^bn/.test(navigator.language)?1:2,true);
       <a href="website-development-west-bengal.html"><div>All of West Bengal<br><span>Remote delivery</span></div><i class="cd-icon" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></i></a>
     </div>
     <div class="rv" style="margin-top:28px"><h3>Website design across India (online)</h3><p>Based in Dubrajpur, Birbhum. Projects for clients in other cities are discussed and delivered online.</p></div>
-    <nav class="area-list rv" aria-label="Online service areas">
-      <a href="website-designer-delhi.html"><div>Delhi<br><span>Online website design</span></div></a>
-      <a href="website-designer-mumbai.html"><div>Mumbai<br><span>Online website design</span></div></a>
-      <a href="website-designer-kolkata.html"><div>Kolkata<br><span>Online website design</span></div></a>
-      <a href="website-designer-bangalore.html"><div>Bangalore<br><span>Online website design</span></div></a>
-      <a href="website-designer-hyderabad.html"><div>Hyderabad<br><span>Online website design</span></div></a>
-      <a href="website-designer-chennai.html"><div>Chennai<br><span>Online website design</span></div></a>
-      <a href="website-designer-pune.html"><div>Pune<br><span>Online website design</span></div></a>
-      <a href="website-designer-ahmedabad.html"><div>Ahmedabad<br><span>Online website design</span></div></a>
-      <a href="website-designer-jaipur.html"><div>Jaipur<br><span>Online website design</span></div></a>
-      <a href="website-designer-lucknow.html"><div>Lucknow<br><span>Online website design</span></div></a>
-    </nav>
+    <p class="rv" style="margin-top:18px">For projects anywhere in India, see <a href="freelance-website-app-developer-india.html" style="text-decoration:underline">remote development services and project examples</a>.</p>
   </div>
 </section>
 
@@ -811,40 +792,14 @@ show(/^hi/.test(navigator.language)?0:/^bn/.test(navigator.language)?1:2,true);
     <div class="f-grid">
       <div class="f-about">
         <a class="brand" href="#home"><span class="logo">CD</span><span><b>Digital Agency by Chandan Das</b></span></a>
-        <p>Freelance website, app, game and digital marketing expert helping businesses across West Bengal and all over India go online.</p>
+        <p>Independent freelance website, app and software developer serving businesses across India online.</p>
         <address>Ranjan Bazar, Das Para, Dubrajpur,<br>Birbhum, West Bengal 731123<br>Call: <a href="tel:+919735474770">9735474770</a><br>WhatsApp: <a href="https://wa.me/917549459770" target="_blank" rel="noopener">7549459770</a></address>
       </div>
       <div>
-        <h3>Services</h3>
-        <ul>
-          <li><a href="website-development-west-bengal.html">Website Design</a></li>
-          <li><a href="ecommerce-website-birbhum.html">Ecommerce Website</a></li>
-          <li><a href="mobile-app-development-west-bengal.html">Android &amp; iOS App</a></li>
-          <li><a href="smart-tv-ott-app-development-india.html">Smart TV &amp; OTT Apps</a></li>
-          <li><a href="billing-software-dubrajpur.html">Billing Software</a></li>
-          <li><a href="seo-service-birbhum.html">SEO Service</a></li>
-          <li><a href="game-development-india.html">Game Development</a></li>
-          <li><a href="digital-marketing-dubrajpur.html">Digital Marketing</a></li>
-          <li><a href="branding-design-west-bengal.html">Logo &amp; Branding Design</a></li>
-          <li><a href="website-app-maintenance-support.html">Maintenance &amp; Support</a></li>
-          <li><a href="#services">All Services</a></li>
-          <li><a href="digital-services-west-bengal.html">Detailed Digital Services Guide</a></li>
-        </ul>
+        <h3>Services</h3><ul><li><a href="website-development-west-bengal.html">Website Development</a></li><li><a href="mobile-app-development-west-bengal.html">Mobile Apps</a></li><li><a href="business-software-development-west-bengal.html">Business Software</a></li><li><a href="#services">All Services</a></li></ul>
       </div>
       <div>
-        <h3>Service Areas</h3><p><b>Base: Dubrajpur, Birbhum | Work: All India Online</b></p>
-        <ul>
-          <li><a href="website-design-dubrajpur.html">Dubrajpur</a></li>
-          <li><a href="website-design-suri.html">Suri</a></li>
-          <li><a href="website-design-bolpur.html">Bolpur</a></li>
-          <li><a href="website-design-rampurhat.html">Rampurhat</a></li>
-          <li><a href="website-design-sainthia.html">Sainthia</a></li>
-          <li><a href="website-design-nalhati.html">Nalhati</a></li>
-          <li><a href="website-design-birbhum.html">All Birbhum</a></li>
-          <li><a href="seo-service-asansol.html">Asansol</a></li>
-          <li><a href="website-design-siliguri.html">Siliguri</a></li>
-          <li><a href="website-development-west-bengal.html">West Bengal</a></li><li><a href="freelance-website-app-developer-india.html">All India</a></li>
-        </ul>
+        <h3>Service Areas</h3><p><b>Base: Dubrajpur, Birbhum | Work: All India Online</b></p><ul><li><a href="website-design-birbhum.html">Birbhum</a></li><li><a href="#areas">West Bengal service areas</a></li><li><a href="freelance-website-app-developer-india.html">Across India (online)</a></li></ul>
       </div>
       <div>
         <h3>Quick Links</h3>
@@ -858,7 +813,7 @@ show(/^hi/.test(navigator.language)?0:/^bn/.test(navigator.language)?1:2,true);
       </div>
     </div>
     <div class="f-bottom">
-      <span>© 2026 Digital Agency by Chandan Das. All rights reserved.</span>
+      <span>© 2027 Digital Agency by Chandan Das. All rights reserved.</span>
       <span>www.digitalagencybychandandas.in</span>
     </div>
   </div>
