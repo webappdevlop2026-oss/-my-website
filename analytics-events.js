@@ -18,7 +18,10 @@
     if (!anchor) return;
     var href = anchor.getAttribute('href') || '';
     var shareMethod = anchor.getAttribute('data-share-method');
-    if (shareMethod === 'whatsapp' || shareMethod === 'facebook') window.agencyTrack('share_click', {method:shareMethod});
+    if (shareMethod === 'whatsapp' || shareMethod === 'facebook') {
+      window.agencyTrack('share_click', {method:shareMethod});
+      return; // Sharing a service is not an enquiry to the agency.
+    }
     if (anchor.hasAttribute('data-quote-link') || anchor.hasAttribute('data-sample-quote')) {
       window.agencyTrack('quote_start',{lead_source:anchor.hasAttribute('data-sample-quote')?'portfolio':'service_page'});
     }
