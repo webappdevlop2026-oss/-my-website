@@ -15,7 +15,8 @@
   };
   document.addEventListener('click', function (event) {
     var anchor = event.target.closest && event.target.closest('a[href]');
-    if (!anchor) return;
+    // Links created by the visitor in the WhatsApp URL builder are not enquiries.
+    if (!anchor || anchor.closest('#waResult')) return;
     var href = anchor.getAttribute('href') || '';
     var shareMethod = anchor.getAttribute('data-share-method');
     if (shareMethod === 'whatsapp' || shareMethod === 'facebook') {
