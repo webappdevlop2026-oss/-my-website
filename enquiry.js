@@ -65,13 +65,19 @@
     retry.hidden = false;
     status.style.color = '#bdeaff';
     status.textContent = 'Tap Send in WhatsApp to share your request. WhatsApp-এ Send চাপুন।';
+    let opened=false;
     // Keep the form and a direct user-activated link if a popup is blocked.
     try {
       const win=window.open('about:blank','_blank');
-      if(win){win.opener=null;win.location.replace(url)}
+      if(win){
+        win.opener=null;
+        win.location.replace(url);
+        opened=true;
+        window.agencyTrack?.('whatsapp_click',{contact_method:'whatsapp',lead_source:'enquiry_form'});
+      }
       else status.textContent='Tap “Open WhatsApp” below, then press Send.';
     } catch (_) { status.textContent='Open the WhatsApp draft using the link below.'; }
-    window.agencyTrack?.('whatsapp_click',{contact_method:'whatsapp',lead_source:'enquiry_form'});
+
     try {
       if (key===savedKey) return;
       if (!window.sb?.from) throw new Error('Storage unavailable');
@@ -84,8 +90,9 @@
       if (!result || result.error || !(result.status>=200 && result.status<300)) throw new Error('No confirmation');
       savedKey=key;
       window.agencyTrack?.('generate_lead',{lead_source:'enquiry_form',contact_method:'form'});
-      if (draftUrl===url) status.textContent='Your enquiry was saved. Press Send in WhatsApp to start the chat.';
+      if (draftUrl===url) status.textContent=opened?'Your enquiry was saved. Press Send in WhatsApp to start the chat.':'Your enquiry was saved. Tap Open WhatsApp below to start the chat.';
     } catch (_) {
+      window.agencyTrack?.('enquiry_save_error',{lead_source:'enquiry_form'});
       if (draftUrl===url) status.textContent='Could not confirm a saved enquiry. Please send the WhatsApp message or call 9735474770.';
     } finally {
       busy=false;

@@ -4,7 +4,7 @@
   if (window.agencyTrack) return;
   var measurementId = 'G-9929BK5LN5';
   window.agencyTrack = function (name, details) {
-    if (!['whatsapp_click', 'call_click', 'generate_lead', 'demo_select', 'quote_start', 'share_click'].includes(name)) return;
+    if (!['whatsapp_click', 'call_click', 'generate_lead', 'enquiry_save_error', 'demo_select', 'quote_start', 'share_click'].includes(name)) return;
     if (typeof window.gtag !== 'function') return;
     var params = {send_to: measurementId, transport_type: 'beacon', page_location: location.origin + location.pathname};
     ['contact_method', 'lead_source', 'method'].forEach(function (key) {
